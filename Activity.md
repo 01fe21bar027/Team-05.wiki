@@ -1,4 +1,4 @@
-# Details About The Team Members
+# Details About Team Members
 
 |Name|Address|Photos|Hobbies/Interest|Others|
 |----|-------|------|----------------|------|
